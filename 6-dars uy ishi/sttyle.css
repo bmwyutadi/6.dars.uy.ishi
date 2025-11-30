@@ -1,0 +1,44 @@
+/* Orqa fon */
+body {
+    background: linear-gradient(135deg, #4c6ef5, #15aabf);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Tugmalar joylashadigan container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 ustun */
+    gap: 15px;
+    width: 80%;
+    max-width: 600px;
+}
+
+/* Tugma dizayni */
+button {
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    font-weight: bold;
+    color: #333;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effekti */
+button:hover {
+    background: #4c6ef5;
+    color: white;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
